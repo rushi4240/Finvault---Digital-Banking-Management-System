@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Src/" />
+  <Folder Name="/Src/Services/" />
+  <Folder Name="/Src/Services/UserService/">
+    <Project Path="src/Services/UserService/FinVault.User.Application/FinVault.User.Application.csproj" Id="520fc12c-5c69-41ba-b1e6-a3e794a8d251" />
+    <Project Path="src/Services/UserService/FinVault.User.Domain/FinVault.User.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Tests/" />
+  <Folder Name="/Tests/UserService/">
+    <Project Path="Tests/UserService/FinVault.User.Domain.Tests/FinVault.User.Domain.Tests.csproj" Id="a1ff25a9-c987-4e33-8778-ce7f904674e1" />
+  </Folder>
+</Solution>
